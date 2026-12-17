@@ -24,6 +24,43 @@ const preguntas = [
         pregunta: "¿Cuál es mi comida favorita?",
         opciones: ["Arroz con pollo", "Papas fritas", "Las menores", "Todas son correctas"],
         correcta: 3
+    }, 
+
+    {
+        pregunta: "¿De que lado soy politicamente?",
+        opciones: ["De derecha", "De izquierda", "Centro", "Ninguno"],
+        correcta: 2
+    },
+
+    {
+        pregunta: "¿Que me gusta más?",
+        opciones: ["Los autos", "Los dinosaurios", "Sonic", "Programar"],
+        correcta: 1
+    },
+
+    {
+        pregunta: "¿En que año empecé a hacer deporte?",
+        opciones: ["2022", "2025", "2023", "2024"],
+        correcta: 0
+    },
+
+    
+    {
+        pregunta: "¿Cuantas personas he besado en 2026?",
+        opciones: ["1", "0", "4", "2"],
+        correcta: 2
+    },
+
+    {
+        pregunta: "¿Con cuantas menores he estado?",
+        opciones: ["3", "0", "6", "2"],
+        correcta: 0
+    },
+
+    {
+        pregunta: "¿Cual de estas afirmaciones es verdadera?",
+        opciones: ["Me encantan los completos", "Tengo sida", "Me vi todo One Piece", "Tengo fimosis"],
+        correcta: 3
     }
 ];
 
