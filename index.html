@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Cuánto me conoces?</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section id="inicio">
+            <span class="etiqueta">QUIZ PERSONAL</span>
+            <h1>¿Cuánto me conoces?</h1>
+            <p>Demuestra cuanto sabes sobre mi.</p>
+            <button onclick="comenzarQuiz()">Comenzar</button>
+        </section>
+
+        <section id="juego" class="oculto">
+            <div class="progreso">
+                <span id="numeroPregunta"></span>
+                <span id="contador"></span>
+            </div>
+
+            <div class="barra">
+                <div id="relleno"></div>
+            </div>
+
+            <h2 id="pregunta"></h2>
+            <div id="alternativas"></div>
+        </section>
+
+        <section id="resultado" class="oculto">
+            <h1>Terminaste</h1>
+            <div id="puntuacion"></div>
+            <p id="mensaje"></p>
+            <button onclick="location.reload()">Volver a jugar</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
